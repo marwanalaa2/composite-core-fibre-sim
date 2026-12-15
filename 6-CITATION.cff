@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: All-optical logic in a composite-core optical fibre - simulation package
+message: If you use this code or these results, please cite the paper and this repository.
+type: software
+authors:
+  - family-names: Raslan
+    given-names: Marwan Alaa Mohamed Mohamed
+    affiliation: Higher Institute for Optics Technology, Cairo, Egypt
+year: 2026
+license: MIT
+doi: 10.5281/zenodo.25225650
+repository-code: https://github.com/marwanalaa2/composite-core-fibre-sim
+abstract: >-
+  Split-step Fourier solver for a cross-phase-modulation Mach-Zehnder logic gate in a composite-core
+  nonlinear optical fibre, an LP01 mode solver for the same core, and the gain-saturation calculation.
+  Produces every figure and every number in the accompanying paper.
